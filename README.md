@@ -230,3 +230,11 @@ Dataset File: `e_commerce_shopper_behaviour_and_lifestyle.zip`
 ## 🎓 11. Project Type
 
 Exploratory Data Analysis (EDA)
+
+## Project Contributors
+
+The Sinter Squad
+## Author
+Bibek Roy  
+B.Tech – Ceramic Technology  
+Government College of Engineering and Ceramic Technology (GCECT)
